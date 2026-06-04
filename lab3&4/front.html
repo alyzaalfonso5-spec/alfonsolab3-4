@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Alfonso Registration Page</title>
+        <link rel="stylesheet" href="design.css">
+    </head>
+    
+    <body>
+        <div class="container">
+            
+            <div class="form">
+                <p id="welcometext">
+                    Please tell us a little bit about yourself!
+                </p>
+            
+            </div>
+            
+            <div class="formleft">
+                <form action="login.php" method="POST" onsubmit="return validateLogin()">
+                    <label>Email</label>
+                    
+                    <input
+                    type="email"
+                    id="emailInput"
+                    name="email"
+                    required>
+                    <label>Password</label>
+                    
+                    <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    required>
+                    
+                    <button type="submit" class="login">  Log in </button>
+                    
+                    <div class="Signup">
+                        <p>Don't have an account?</p>
+                        
+                        <a href="signup.html">Sign Up</a>
+                    
+                    </div>
+                </form>
+            
+            </div>
+        
+        </div>
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="java.js"></script>
+    
+    </body>
+</html>
